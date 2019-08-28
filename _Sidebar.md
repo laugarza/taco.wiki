@@ -1,2 +1,2 @@
 - [[Home]]
-- [To be created](To be created#A-section)
+- [To_be_created](To_be_created#A-section)
